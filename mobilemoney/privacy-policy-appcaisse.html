@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -26,6 +25,17 @@
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
   th { color:var(--muted); font-weight:600; }
   a { color:var(--brand); }
+  html { scroll-behavior:smooth; }
+  section { scroll-margin-top:16px; }
+  section:target { border-color:var(--brand); box-shadow:0 0 0 2px var(--brand); }
+  h2 a.anchor { color:inherit; text-decoration:none; }
+  h2 a.anchor:hover { text-decoration:underline; }
+  .toc { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 22px; margin-bottom:16px; }
+  .toc h2 { font-size:17px; }
+  .toc ol { margin:0; padding-left:22px; }
+  .toc li { margin-bottom:2px; }
+  .toc a { text-decoration:none; }
+  .toc a:hover { text-decoration:underline; }
   footer { color:var(--muted); font-size:13px; text-align:center; margin-top:24px; }
 </style>
 </head>
@@ -37,19 +47,35 @@
     <div class="meta">Dernière mise à jour : 7 décembre 2026</div>
   </header>
 
-  <section>
-    <h2>1. Qui sommes-nous ?</h2>
+  <nav class="toc">
+    <h2>Sommaire</h2>
+    <ol>
+      <li><a href="#qui-sommes-nous">Qui sommes-nous ?</a></li>
+      <li><a href="#public">À qui s'adresse l'application ?</a></li>
+      <li><a href="#donnees-collectees">Données que nous collectons</a></li>
+      <li><a href="#utilisation">Pourquoi utilisons-nous ces données ?</a></li>
+      <li><a href="#partage">Partage des données</a></li>
+      <li><a href="#securite">Sécurité</a></li>
+      <li><a href="#conservation">Durée de conservation</a></li>
+      <li><a href="#suppression">Suppression du compte et des données</a></li>
+      <li><a href="#enfants">Enfants</a></li>
+      <li><a href="#modifications">Modifications de cette politique</a></li>
+    </ol>
+  </nav>
+
+  <section id="qui-sommes-nous">
+    <h2><a class="anchor" href="#qui-sommes-nous">1. Qui sommes-nous ?</a></h2>
     <p>L'application DISTRIFORCE SHOP MOBILE MONEY (« l'application ») est éditée par SOFTEXPERTISE, Côte d'Ivoire (« nous »), responsable du traitement des données décrites ci-dessous.</p>
     <p>Contact : <a href="mailto:anderson.ambeu@softexpertise.com">anderson.ambeu@softexpertise.com</a></p>
   </section>
 
-  <section>
-    <h2>2. À qui s'adresse l'application ?</h2>
+  <section id="public">
+    <h2><a class="anchor" href="#public">2. À qui s'adresse l'application ?</a></h2>
     <p>L'application est destinée aux caissiers des points de vente Mobile Money équipés de la solution DISTRIFORCE. Elle n'est pas destinée au grand public. Un compte créé par le responsable du point de vente est nécessaire pour se connecter.</p>
   </section>
 
-  <section>
-    <h2>3. Données que nous collectons</h2>
+  <section id="donnees-collectees">
+    <h2><a class="anchor" href="#donnees-collectees">3. Données que nous collectons</a></h2>
     <table>
       <tr><th>Catégorie</th><th>Détail</th></tr>
       <tr><td>Compte utilisateur</td><td>Nom, identifiant de connexion (numéro de téléphone ou e-mail), point de vente de rattachement, rôle.</td></tr>
@@ -62,8 +88,8 @@
     <p>Nous ne collectons pas votre position géographique ni vos contacts.</p>
   </section>
 
-  <section>
-    <h2>4. Pourquoi utilisons-nous ces données ?</h2>
+  <section id="utilisation">
+    <h2><a class="anchor" href="#utilisation">4. Pourquoi utilisons-nous ces données ?</a></h2>
     <ul>
       <li>Enregistrer et suivre les transactions et les commissions de la caisse.</li>
       <li>Traiter les demandes envoyées par la Borne.</li>
@@ -74,8 +100,8 @@
     </ul>
   </section>
 
-  <section>
-    <h2>5. Partage des données</h2>
+  <section id="partage">
+    <h2><a class="anchor" href="#partage">5. Partage des données</a></h2>
     <p>Nous ne vendons pas vos données. Elles sont accessibles :</p>
     <ul>
       <li>au responsable et au grossiste auxquels votre point de vente est rattaché, pour le suivi de l'activité ;</li>
@@ -84,13 +110,13 @@
     </ul>
   </section>
 
-  <section>
-    <h2>6. Sécurité</h2>
+  <section id="securite">
+    <h2><a class="anchor" href="#securite">6. Sécurité</a></h2>
     <p>Les échanges entre l'application et nos serveurs sont chiffrés (HTTPS). L'accès est protégé par authentification, et les droits dépendent du rôle de chaque utilisateur. Aucune méthode n'étant totalement infaillible, nous vous demandons de garder vos identifiants confidentiels.</p>
   </section>
 
-  <section>
-    <h2>7. Durée de conservation</h2>
+  <section id="conservation">
+    <h2><a class="anchor" href="#conservation">7. Durée de conservation</a></h2>
     <p>Les données de transactions sont conservées pendant la durée nécessaire au suivi comptable et aux obligations légales. Les données du compte sont supprimées ou anonymisées après la fermeture du compte, sous réserve de ces obligations.</p>
   </section>
 
@@ -100,18 +126,18 @@
     <p>Pour exercer ces droits, écrivez-nous à <a href="mailto:[EMAIL_DE_CONTACT]">[EMAIL_DE_CONTACT]</a>. Vous pouvez aussi saisir l'Autorité de régulation des télécommunications/TIC de Côte d'Ivoire (ARTCI), autorité de protection des données.</p>
   </section> -->
 
-  <section>
-    <h2>8. Suppression du compte et des données</h2>
+  <section id="suppression">
+    <h2><a class="anchor" href="#suppression">8. Suppression du compte et des données</a></h2>
     <p>Pour demander la suppression de votre compte et des données associées, adressez votre demande à <a href="mailto:anderson.ambeu@softexpertise.com">anderson.ambeu@softexpertise.com</a> en indiquant votre nom et votre point de vente. Les données que la loi nous oblige à conserver, notamment les transactions, ne peuvent pas être effacées avant la fin de leur durée de conservation.</p>
   </section>
 
-  <section>
-    <h2>9. Enfants</h2>
+  <section id="enfants">
+    <h2><a class="anchor" href="#enfants">9. Enfants</a></h2>
     <p>L'application est réservée aux adultes exerçant une activité professionnelle. Nous ne collectons pas sciemment de données concernant des mineurs.</p>
   </section>
 
-  <section>
-    <h2>10. Modifications de cette politique</h2>
+  <section id="modifications">
+    <h2><a class="anchor" href="#modifications">10. Modifications de cette politique</a></h2>
     <p>Nous pouvons mettre à jour cette politique. La date de dernière mise à jour figure en haut de la page ; en cas de changement important, les utilisateurs en seront informés.</p>
   </section>
 
